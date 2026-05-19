@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "NGH JS Decompiler/1.0.0": {
+        "runtime": {
+          "NGH JS Decompiler.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "NGH JS Decompiler/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
