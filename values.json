@@ -1,5 +1,6 @@
 {
   "_how_to": {
+    "version": "Number checked every 30 seconds in the background. Start at 1 and bump higher (2, 3, 4...) whenever you update this file so changes apply automatically without opening the popup.",
     "enabled": "Set to true to turn price rewriting ON, or false to turn it OFF.",
     "mode": "Choose 'targeted' (use rules in targets), 'multiply' (multiply ALL prices by factor), or 'fixed' (replace ALL prices with fixed).",
     "factor": "Number used when mode is 'multiply' (example: 1.5 increases prices by 50%, 0.8 discounts by 20%).",
@@ -10,15 +11,24 @@
       "val": "Target number to compare against (or minimum number when cond is 'between'). Currency symbols/commas optional.",
       "val2": "Maximum number when cond is 'between'; leave as '' for all other conditions.",
       "action": "What to do when matched: 'set' (replace with amount), 'add' (add amount), 'sub' (subtract amount), or 'mul' (multiply by amount).",
-      "amount": "Value used by the action (e.g. '24.99' for set/add/sub, or '0.9' for mul).",
+      "amount": "Value used by the action (e.g. '52.94' for set/add/sub, or '0.9' for mul).",
       "enabled": "Set to true to run this rule, or false to disable it without deleting it."
     }
   },
+  "version": 1,
   "enabled": true,
   "mode": "targeted",
   "factor": 1.5,
   "fixed": 9.99,
   "targets": [
+    {
+      "cond": "eq",
+      "val": "42.94",
+      "val2": "",
+      "action": "set",
+      "amount": "52.94",
+      "enabled": true
+    },
     {
       "cond": "eq",
       "val": "19.99",
@@ -35,14 +45,6 @@
       "amount": "25.00",
       "enabled": true
     },
-    {
-  "cond": "eq",
-  "val": "42.94",
-  "val2": "",
-  "action": "set",
-  "amount": "52.94",
-  "enabled": true
-},
     {
       "cond": "gt",
       "val": "1000",
