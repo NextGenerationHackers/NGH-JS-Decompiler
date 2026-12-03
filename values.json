@@ -15,7 +15,7 @@
       "enabled": "Set to true to run this rule, or false to disable it without deleting it."
     }
   },
-  "version": 4,
+  "version": 5,
   "enabled": true,
   "mode": "targeted",
   "factor": 1.5,
@@ -47,8 +47,8 @@
     },
     {
       "cond": "between",
-      "val": "3000",
-      "val2": "3500",
+      "val": "2750",
+      "val2": "3600",
       "action": "add",
       "amount": "1000",
       "enabled": true
