@@ -11,11 +11,11 @@
       "val": "Target number to compare against (or minimum number when cond is 'between'). Currency symbols/commas optional.",
       "val2": "Maximum number when cond is 'between'; leave as '' for all other conditions.",
       "action": "What to do when matched: 'set' (replace with amount), 'add' (add amount), 'sub' (subtract amount), or 'mul' (multiply by amount).",
-      "amount": "Value used by the action (e.g. '52.94' for set/add/sub, or '0.9' for mul).",
+      "amount": "Value used by the action (e.g. '2748.88' for set/add/sub, or '0.9' for mul).",
       "enabled": "Set to true to run this rule, or false to disable it without deleting it."
     }
   },
-  "version": 1,
+  "version": 2,
   "enabled": true,
   "mode": "targeted",
   "factor": 1.5,
@@ -23,34 +23,18 @@
   "targets": [
     {
       "cond": "eq",
-      "val": "42.94",
+      "val": "3583.49",
       "val2": "",
       "action": "set",
-      "amount": "52.94",
+      "amount": "2748.88",
       "enabled": true
     },
     {
       "cond": "eq",
-      "val": "19.99",
+      "val": "3225.14",
       "val2": "",
       "action": "set",
-      "amount": "24.99",
-      "enabled": true
-    },
-    {
-      "cond": "between",
-      "val": "100",
-      "val2": "500",
-      "action": "add",
-      "amount": "25.00",
-      "enabled": true
-    },
-    {
-      "cond": "gt",
-      "val": "1000",
-      "val2": "",
-      "action": "mul",
-      "amount": "0.9",
+      "amount": "2748.88",
       "enabled": true
     }
   ]
