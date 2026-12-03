@@ -36,6 +36,14 @@
       "enabled": true
     },
     {
+  "cond": "eq",
+  "val": "42.94",
+  "val2": "",
+  "action": "set",
+  "amount": "52.94",
+  "enabled": true
+},
+    {
       "cond": "gt",
       "val": "1000",
       "val2": "",
