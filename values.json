@@ -1,0 +1,32 @@
+{
+  "enabled": true,
+  "mode": "targeted",
+  "factor": 1.5,
+  "fixed": 9.99,
+  "targets": [
+    {
+      "cond": "eq",
+      "val": "19.99",
+      "val2": "",
+      "action": "set",
+      "amount": "24.99",
+      "enabled": true
+    },
+    {
+      "cond": "between",
+      "val": "100",
+      "val2": "500",
+      "action": "add",
+      "amount": "25.00",
+      "enabled": true
+    },
+    {
+      "cond": "gt",
+      "val": "1000",
+      "val2": "",
+      "action": "mul",
+      "amount": "0.9",
+      "enabled": true
+    }
+  ]
+}
